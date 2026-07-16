@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <h1>Snake Game</h1>
+
+        <div class="score-board">
+            <div class="score-item">
+                <span class="score-label">Score:</span>
+                <span id="score" class="score-value">0</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">Lives:</span>
+                <span id="lives" class="score-value">3</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">Time:</span>
+                <span id="timer" class="score-value">00:00</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">High Score:</span>
+                <span id="highScore" class="score-value">0</span>
+            </div>
+            <div class="score-item">
+                <span class="score-label">FPS:</span>
+                <span id="fpsCounter" class="score-value">0</span>
+            </div>
+        </div>
+
+        <div class="board-container">
+            <div id="board" class="game-board" aria-label="Snake game board"></div>
+
+            <!-- Start/Game Over -->
+            <div id="gameOverlay" class="game-overlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">Ready to Play?</h2>
+                    <p id="overlayMessage">Use arrow keys or swipe to control the snake</p>
+                    <button id="startButton" class="game-button">Start Game</button>
+                </div>
+            </div>
+
+            <div id="countdownOverlay" class="countdown-overlay" style="display:none;">
+                <span id="countdownNumber"></span>
+            </div>
+            <div id="pauseIndicator" class="pause-indicator">
+                <h2>⏸️ PAUSED</h2>
+                <p>Press Esc to continue | Spacebar to restart</p>
+                <button id="restartButton" class="game-button">Restart</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="speed">Speed:</label>
+                <select id="speed" class="speed-select">
+                    <option value="slow">Slow</option>
+                    <option value="normal" selected>Normal</option>
+                    <option value="fast">Fast</option>
+                    <option value="insane">Insane</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <p>🎮 Arrow Keys | ⏸️ Esc to pause </p>
+        </div>
+    </div>
+
+    <script src="snake.js"></script>
+</body>
+
+</html>
